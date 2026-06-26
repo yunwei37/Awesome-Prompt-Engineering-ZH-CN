@@ -216,6 +216,7 @@
 | 名称 | 描述 | URL |
 | :---:|:----:|:----:|
 | **AI文本分类器** | AI文本分类器是一个经过精细调整的GPT模型，可以预测一段文本是来自于各种来源（如ChatGPT）的AI生成的可能性。 | [[OpenAI]](https://platform.openai.com/ai-text-classifier) |
+[Auferet](https://auferet.com) - AI game master with persistent memory for your characters and uploaded lore; solo or multiplayer, with 5e and Pathfinder 2e modes.
 | **GPT-2输出检测器** | 这是一个基于🤗/Transformers实现的RoBERTa的在线演示| [[HuggingFace]](https://huggingface.co/spaces/openai/openai-detector) |
 | **Openai检测器** | 用于指示由AI编写的文本的AI分类器（OpenAI Detector Python wrapper）| [[GitHub]](https://github.com/promptslab/openai-detector) |
 
