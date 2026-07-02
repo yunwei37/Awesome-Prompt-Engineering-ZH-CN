@@ -209,6 +209,7 @@
 | **LaMDA-rlhf-pytorch** | Google的LaMDA的开源预训练实现，使用PyTorch。添加类似于ChatGPT的RLHF。 | [[Github]](https://github.com/conceptofmind/LaMDA-rlhf-pytorch) |
 | **RLHF** | 通过人的反馈实现强化学习的实现 | [[Github]](https://github.com/xrsrke/instructGOOSE) |
 | **GLM-130B** | GLM-130B：一个开放的双语预训练模型| [[Github]](https://github.com/THUDM/GLM-130B) |
+| **Future AGI** | 开源平台，用于测试、评估并自动优化提示词，内置 70+ 评估指标与 LLM-as-a-judge。 | [[Github]](https://github.com/future-agi/future-agi) |
 
 ## AI内容检测器
 🔎
