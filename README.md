@@ -168,6 +168,7 @@
 | **Prompts AI** | GPT-3 的高级工作场所 | [[Github]](https://github.com/sevazhidkov/prompts-ai) |
 | **Prompt Source** | PromptSource 是一个用于创建、共享和使用自然语言提示的工具包。 | [[Github]](https://github.com/bigscience-workshop/promptsource) |
 | **ThoughtSource** | 一个用于机器思考科学的框架 | [[Github]](https://github.com/OpenBioLink/ThoughtSource) |
+| **Omni-Rewriter** | 开放的图像/视频 Prompt Expansion Agent Harness：schema → Writer 草稿 → 确定性校验 → 有界修复 → 方言渲染。扩写 ≠ 生成。 | [[Github]](https://github.com/WayneJin0918/Omni-Rewriter) |
 
 
 ## Api
