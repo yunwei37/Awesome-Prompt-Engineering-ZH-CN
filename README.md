@@ -188,6 +188,7 @@
 |      名称                | 描述  | URL |
 | :-------------------- | :----------: | :----------: |
 | **P3 (Public Pool of Prompts)** | P3 (Public Pool of Prompts) 是一个包含各种 NLP 任务的 prompted English 数据集集合。 | [[HuggingFace]](https://huggingface.co/datasets/bigscience/P3) |
+| **MiniMax H3 1K Prompt Dataset** | 1,000 条文本生成视频（T2V）提示词数据集：3 字段提示词结构拆解、10 条可复用提示词、H3 与竞品模型对比。 | [[Atlas]](https://neta.art/use-cases/en/h3-1000-prompt-list) · [[Github]](https://github.com/yangzhou-chaofan/minimax-h3-1000-prompts) |
 | **Awesome ChatGPT Prompts** | 该仓库包括用于更好地使用 ChatGPT 的 ChatGPT prompt curation。 | [[Github]](https://github.com/f/awesome-chatgpt-prompts) |"## 模型
 
 🧠
