@@ -168,6 +168,7 @@
 | **Prompts AI** | GPT-3 的高级工作场所 | [[Github]](https://github.com/sevazhidkov/prompts-ai) |
 | **Prompt Source** | PromptSource 是一个用于创建、共享和使用自然语言提示的工具包。 | [[Github]](https://github.com/bigscience-workshop/promptsource) |
 | **ThoughtSource** | 一个用于机器思考科学的框架 | [[Github]](https://github.com/OpenBioLink/ThoughtSource) |
+| **Health Vietnam** | 提供基于 WHO 亚太标准的开源健康临床技能（`SKILL.md`）、免鉴权只读远程 MCP 服务（`https://healthvietnam.com/mcp`）及多语言健康计算器工具集，用于健康检索与结构化指标计算工作流（仅供参考，非医疗诊断）。 | [[Github]](https://github.com/healthvietnam/healthvietnam.com) |
 
 
 ## Api
